@@ -1,0 +1,24 @@
+{
+  "name": "assignment4-review-api",
+  "version": "1.0.0",
+  "description": "REST API for managing customer reviews",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --check server.js && node --check src/config/db.js && node --check src/controller/reviewController.js && node --check src/middleware/validationMiddleware.js && node --check src/model/reviewModel.js && node --check src/routes/review.route.js && node --check src/service/reviewService.js && node --check src/validationSchema/reviewValidationSchema.js",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Garvit Harkawat",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.2.5",
+    "mongoose": "^9.9.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
